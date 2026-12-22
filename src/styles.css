@@ -1,0 +1,159 @@
+:root {
+  --campo: #12402e;
+  --tiza: #f4f7f2;
+  --gol: #f2b705;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--campo);
+  color: var(--tiza);
+  font-family: Barlow, sans-serif;
+  min-height: 100vh;
+}
+main {
+  max-width: 640px;
+  margin: auto;
+  padding: 24px 16px;
+}
+h1,
+h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  line-height: 1.05;
+}
+h1 {
+  font-size: 2.8rem;
+  margin: 0 0 24px;
+}
+nav {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  align-items: end;
+  border-bottom: 2px solid var(--tiza);
+}
+button {
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0 0 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.barra {
+  background: rgba(244, 247, 242, 0.35);
+  width: 100%;
+}
+button[aria-pressed="true"] {
+  color: var(--gol);
+  font-weight: 600;
+}
+button[aria-pressed="true"] .barra {
+  background: var(--gol);
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+.lista-ejercicios {
+  display: grid;
+  gap: 18px;
+}
+.tarjeta-ejercicio {
+  padding: 20px;
+  border: 1px solid rgba(244, 247, 242, 0.55);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.12);
+}
+.cabecera-ejercicio {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+.cabecera-ejercicio h4 {
+  margin: 0;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.65rem;
+  line-height: 1.1;
+}
+.controles-ejercicio {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 8px;
+}
+.series {
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+.control-realizado {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.control-realizado input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--gol);
+}
+.imagen-ejercicio {
+  width: min(100%, 430px);
+  margin: 20px auto;
+  border: 1px solid rgba(244, 247, 242, 0.55);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: rgba(244, 247, 242, 0.7);
+}
+.imagen-ejercicio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.descripcion-ejercicio {
+  margin: 0;
+  line-height: 1.55;
+}
+.hecho h4 {
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--gol);
+}
+:focus-visible {
+  outline: 2px solid var(--gol);
+  outline-offset: 2px;
+}
+ol {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+h3 {
+  color: var(--gol);
+  margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+  .tarjeta-ejercicio {
+    padding: 16px;
+  }
+  .cabecera-ejercicio h4 {
+    font-size: 1.4rem;
+  }
+  .imagen-ejercicio {
+    aspect-ratio: 4/3;
+    margin: 16px auto;
+  }
+}

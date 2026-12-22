@@ -1,4 +1,12 @@
 // Edita este archivo para cambiar tu rutina. carga: 0 (libre) a 3 (alta)
+import sprintsImg from "./imagenes/lunes/sprints.jpg";
+import saltoVerticalImg from "./imagenes/lunes/salto-vertical.jpg";
+import pesoMuertoImg from "./imagenes/lunes/peso-muerto.gif";
+import sentadillaBulgarImg from "./imagenes/lunes/sentadilla-bulgar.gif";
+import curlFemoralImg from "./imagenes/lunes/curl-femoral.gif";
+import gemelosImg from "./imagenes/lunes/elevacion-de-gemelos.gif";
+import planchaLateralImg from "./imagenes/lunes/plancha-lateral.gif";
+
 const ejercicio = (nombre, series, descripcion, imagen = "") => ({
   Ejercicio: nombre,
   Imagen: imagen,
@@ -18,43 +26,43 @@ export const semana = [
         "Sprints de 10 a 20 m",
         "6",
         "Acelera con pasos potentes y rápidos durante 10–20 m. Descansa bien entre repeticiones para mantener la velocidad.",
-        "/src/imagenes/lunes/sprints.jpg",
+        sprintsImg,
       ),
       ejercicio(
         "Salto vertical",
         "4 x 4",
         "Desde una posición atlética, impulsa el suelo con ambos pies y salta lo más alto posible. Aterriza suavemente con las rodillas alineadas.",
-        "/src/imagenes/lunes/salto-vertical.jpg",
+        saltoVerticalImg,
       ),
       ejercicio(
         "Peso muerto",
         "4 x 5",
         "Con la espalda neutra, lleva la cadera atrás y mantén la carga cerca del cuerpo. Extiende la cadera para levantarte sin redondear la espalda.",
-        "/src/imagenes/lunes/peso-muerto.gif",
+        pesoMuertoImg,
       ),
       ejercicio(
         "Sentadilla búlgara",
         "3 x 8 por pierna",
         "Apoya el pie trasero en un banco y baja con control sobre la pierna delantera. Mantén el tronco estable y la rodilla alineada con el pie.",
-        "/src/imagenes/lunes/sentadilla-bulgar.gif",
+        sentadillaBulgarImg,
       ),
       ejercicio(
         "Curl nórdico asistido o femoral",
         "3 x 6",
         "Fortalece la parte posterior del muslo: baja lentamente desde las rodillas con ayuda de las manos o usa la máquina de curl femoral.",
-        "/src/imagenes/lunes/curl-femoral.gif",
+        curlFemoralImg,
       ),
       ejercicio(
         "Elevación de gemelos",
         "3 x 15",
         "Eleva los talones hasta quedar sobre las puntas, haz una pausa arriba y baja lentamente con recorrido cómodo.",
-        "/src/imagenes/lunes/elevacion-de-gemelos.gif",
+        gemelosImg,
       ),
       ejercicio(
         "Plancha lateral",
         "3 x 30 s por lado",
         "Apoya antebrazo y pies, eleva la cadera y mantén cabeza, tronco y piernas alineados. Evita que la cadera caiga.",
-        "/src/imagenes/lunes/plancha-lateral.gif",
+        planchaLateralImg,
       ),
     ],
   },
